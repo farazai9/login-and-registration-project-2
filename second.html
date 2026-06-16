@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Questionnaire</title>
+  <link href="style2.css" rel="stylesheet" type="text/css" />
+</head>
+<body onload="welcomefun()">
+  <h2 id="welcome"></h2>
+  <form id="quizForm">
+    <h2 class="heading">Quick Questionnaire</h2>
+
+    <div>
+      <label>1. Which programming language do you prefer?</label><br>
+      <input type="radio" name="q1" value="Python"> Python<br>
+      <input type="radio" name="q1" value="JavaScript"> JavaScript<br>
+      <input type="radio" name="q1" value="Java"> Java<br>
+      <input type="radio" name="q1" value="C++"> C++<br>
+    </div>
+
+    <div>
+      <label>2. Which database do you like most?</label><br>
+      <input type="radio" name="q2" value="MySQL"> MySQL<br>
+      <input type="radio" name="q2" value="PostgreSQL"> PostgreSQL<br>
+      <input type="radio" name="q2" value="MongoDB"> MongoDB<br>
+      <input type="radio" name="q2" value="SQLite"> SQLite<br>
+    </div>
+
+    <div>
+      <label>3. Which front-end framework do you prefer?</label><br>
+      <input type="radio" name="q3" value="React"> React<br>
+      <input type="radio" name="q3" value="Angular"> Angular<br>
+      <input type="radio" name="q3" value="Vue"> Vue<br>
+      <input type="radio" name="q3" value="Svelte"> Svelte<br>
+    </div>
+
+    <div>
+      <label>4. Which operating system do you use most?</label><br>
+      <input type="radio" name="q4" value="Windows"> Windows<br>
+      <input type="radio" name="q4" value="Linux"> Linux<br>
+      <input type="radio" name="q4" value="macOS"> macOS<br>
+      <input type="radio" name="q4" value="Other"> Other<br>
+    </div>
+
+    <div>
+      <label>5. Which cloud platform do you prefer?</label><br>
+      <input type="radio" name="q5" value="AWS"> AWS<br>
+      <input type="radio" name="q5" value="Azure"> Azure<br>
+      <input type="radio" name="q5" value="Google Cloud"> Google Cloud<br>
+      <input type="radio" name="q5" value="Other"> Other<br>
+    </div>
+
+    <button type="submit">Submit</button>
+    <h3 id="submitMessage" class="error"></h3>
+  </form>
+
+  <script>
+    document.getElementById("quizForm").addEventListener("submit", function(event){
+      event.preventDefault();
+      document.getElementById("submitMessage").style.color = "green";
+      document.getElementById("submitMessage").innerHTML = "Your answers have been submitted successfully!";
+    });
+  </script>
+</body>
+</html>
